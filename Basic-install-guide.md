@@ -12,7 +12,7 @@ Setting the time format in administrator settings is a bit buggy. Also you need 
 
 If you don't use the forum template in the installer, to make a trash forum, add [trash] to the beginning of the forum description.
 
-If you make an announcements forum, you need to run the below SQL query to make it where mods/admins are the only ones that can post threads there.
+If you make an announcements forum, you should run the below SQL query to make it where mods/admins are the only ones that can post threads there.
 
 `UPDATE forums set minpowerthread=1 WHERE id=(Announcements forum ID number);`
 
