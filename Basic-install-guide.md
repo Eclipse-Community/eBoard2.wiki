@@ -8,6 +8,8 @@ If you want the template settings, rename settings_template.php to settings.php.
 
 Once the board is installed, here's a few things to note.
 
+If you want to use your own custom logo, put it in the default theme folder as either logo.png or logo.gif. If you use .png you won't need to worry about it being overwritten in a later update, but a .gif is more compatible with older browsers.
+
 Setting the time format in administrator settings is a bit buggy. Also you need to change the time format in your user settings if you change the global settings to see the time format you want.
 
 If you don't use the forum template in the installer, to make a trash forum, add [trash] to the beginning of the forum description.
