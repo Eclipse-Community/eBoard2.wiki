@@ -18,4 +18,4 @@ If you make an announcements forum, you should run the below SQL query to make i
 
 If you also want mods/admins to be the only ones to reply to threads, run this SQL query as well.
 
-`UPDATE forums set minpowerreply=1 WHERE id=7(Announcements forum ID number);`
+`UPDATE forums set minpowerreply=1 WHERE id=(Announcements forum ID number);`
