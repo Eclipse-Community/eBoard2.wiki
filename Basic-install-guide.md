@@ -2,9 +2,7 @@ This guide assumes you have a database and whatever set up already. If you don't
 
 I may or may not have forgotten some details, if you encounter something not discussed here, please contact me (K4sum1).
 
-To install eBoard2 in its current state, you need to create an avatars and a minipics folder in the img directory. You also should delete the plugins folder in the root directory as that is currently very broken.
-
-If you want the template settings, rename settings_template.php to settings.php. You can ignore this part as it's not really needed, but it may help getting the board up and running quicker.
+You should delete the plugins folder in the root directory as that is currently very broken.
 
 Once the board is installed, here's a few things to note.
 
